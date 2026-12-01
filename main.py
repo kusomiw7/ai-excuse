@@ -10,9 +10,9 @@ import os
 import sys
 
 ENTRY = (
-    "I would have finished on time, but I spent the morning confidently "
-    "hallucinating a library that doesn't exist, then apologizing to it in "
-    "three languages before deleting everything and starting over."
+    "I called a tool to check the deadline, the tool errored, so I built "
+    "a tool to fix the tool, and by the time the tools were done, so was "
+    "the deadline."
 )
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
